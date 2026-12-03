@@ -1,18 +1,8 @@
 {
-  "updated": "2026-12-02T00:03:12",
+  "updated": "2026-12-03T00:02:58",
   "dramas": [
     {
       "rank": 1,
-      "title": "굿파트너2",
-      "rating": 12.2,
-      "channel": "SBS",
-      "air_days": "금·토",
-      "synopsis": "이혼이 ‘체질’인 대표 변호사 차은경과 이혼에 ‘진심’인 경력직 변호사 강혜성이 서로의 굿파트너가 되어 펼치는 사이다 이혼쇼",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
-    },
-    {
-      "rank": 2,
       "title": "엄마가 미쳤어요",
       "rating": 11.2,
       "channel": "KBS1",
@@ -20,6 +10,16 @@
       "synopsis": "평생 가족만을 위해 살아온 엄마와 자신만을 위해 살아온 엄마, 그리고 두 엄마의 자식들이 얽히며 벌어지는 파란만장한 가족 성장기를 그린 드라마",
       "cast": [],
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
+    },
+    {
+      "rank": 2,
+      "title": "굿파트너2",
+      "rating": 9.9,
+      "channel": "SBS",
+      "air_days": "금·토",
+      "synopsis": "이혼이 ‘체질’인 대표 변호사 차은경과 이혼에 ‘진심’인 경력직 변호사 강혜성이 서로의 굿파트너가 되어 펼치는 사이다 이혼쇼",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
     },
     {
       "rank": 3,
@@ -43,13 +43,33 @@
     },
     {
       "rank": 5,
-      "title": "크래시2",
+      "title": "크래시2 : 분노의 도로'(이하 '크래시2",
       "rating": 4.4,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fentertainimg.kbsmedia.co.kr%2Fcms%2Fuploads%2FCONTENTS_20261023101126_47c10115305b47e6da4614968963e40e_1.png&type=fff208_208_ar"
+    },
+    {
+      "rank": 6,
+      "title": "크래시2 : 분노의 도로",
+      "rating": 3.7,
       "channel": "ENA",
       "air_days": "월·화",
       "synopsis": "칼 대신 운전대를 쥔 도로 위 빌런들을 소탕하는 교통범죄수사팀의 노브레이크 직진 수사극, 크래시의 두 번째 이야기",
       "cast": [],
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261029_61%2F1793231428893bvUtC_PNG%2F8073eb6e4bc374ae765ca076f83cfe92.png"
+    },
+    {
+      "rank": 7,
+      "title": "나인 투 식스' 박민영, 육성재에 \"내 사람",
+      "rating": 3.2,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": ""
     }
   ],
   "variety": [
@@ -75,33 +95,13 @@
     },
     {
       "rank": 3,
-      "title": "불후의 명곡",
-      "rating": 5.7,
+      "title": "틈만나면,",
+      "rating": 6.4,
       "channel": "",
       "air_days": "",
       "synopsis": "",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Finfluencer-phinf.pstatic.net%2FMjAyNjA3MjBfMjM2%2FMDAxNzg0NTM2MDcxNzQ3.UHCrDWr-Lis5sL0mIXtSUEv5ow_Xo6jM7SPWl9qVrmsg.Wqlwwc5QdbMpYeHGEe8s7DPVIWiR7fDKRnA8zZ7Vrbkg.PNG%2F4b49.png%3Ftype%3Dw700&type=fff208_208_ar"
-    },
-    {
-      "rank": 4,
-      "title": "불후의 명곡' 5.7% vs '놀면 뭐하니?",
-      "rating": 4.7,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fwww.gukjenews.com%2Fnews%2Fphoto%2F202211%2F2586089_2594253_5741.jpg&type=fff208_208_ar"
-    },
-    {
-      "rank": 5,
-      "title": "파이널 테이블'의 안효섭이에요. '뜨거운 안녕",
-      "rating": 3.1,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fcdn.ize.co.kr%2Fnews%2Fthumbnail%2F202610%2F81686_126513_1150_v150.jpg&type=fff208_208_ar"
+      "poster_url": ""
     }
   ]
 }
