@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-03T00:02:58",
+  "updated": "2026-12-04T00:03:44",
   "dramas": [
     {
       "rank": 1,
+      "title": "김부장",
+      "rating": 23.1,
+      "channel": "SBS",
+      "air_days": "",
+      "synopsis": "'세상에서 가장 평범한' 아빠가 하나 뿐인 딸을 되찾기 위해 '세상에서 가장 위험한' 남자가 되어 싸우는 아빠 유니버스 복수 액션 드라마",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20260801_19%2FmMBy5_1785594398590Dtyzd_JPEG%2Fd8501257-d85d-4d55-9ecd-ff853a2eee1c.jpg"
+    },
+    {
+      "rank": 2,
+      "title": ", 10년의 기다림 끝에 출격",
+      "rating": 19.6,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": ""
+    },
+    {
+      "rank": 3,
+      "title": "사랑이 온다",
+      "rating": 17.0,
+      "channel": "KBS2",
+      "air_days": "토·일",
+      "synopsis": "깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260707_59%2F1783387883554RzKRM_JPEG%2Fab4c99424b0dc0e7c60e8ccdb0ef7b46.jpg"
+    },
+    {
+      "rank": 4,
+      "title": "잭팟",
+      "rating": 17.0,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": ""
+    },
+    {
+      "rank": 5,
       "title": "엄마가 미쳤어요",
       "rating": 11.2,
       "channel": "KBS1",
@@ -12,7 +52,7 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
     },
     {
-      "rank": 2,
+      "rank": 6,
       "title": "굿파트너2",
       "rating": 9.9,
       "channel": "SBS",
@@ -22,54 +62,14 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
     },
     {
-      "rank": 3,
+      "rank": 7,
       "title": "욕망의 덫",
-      "rating": 8.1,
+      "rating": 8.8,
       "channel": "KBS2",
       "air_days": "",
       "synopsis": "살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극",
       "cast": [],
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260723_172%2F1784771393221V75Tw_PNG%2F1db379c8b441213deb13cd00fe1202dd.png"
-    },
-    {
-      "rank": 4,
-      "title": "나인 투 식스",
-      "rating": 5.1,
-      "channel": "SBS",
-      "air_days": "수·목",
-      "synopsis": "일로 자신을 증명하며 살아온 이성적인 여자가, 다정하고 감성적인 남자를 만나 일과 사랑, 행복의 기준을 다시 써 내려가는 온앤오프 워러밸 로맨스",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261103_134%2F1793667338998NvW39_JPEG%2F1fbc42e635ceff27b79aca9f1b4dbcb7.jpg"
-    },
-    {
-      "rank": 5,
-      "title": "크래시2 : 분노의 도로'(이하 '크래시2",
-      "rating": 4.4,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fentertainimg.kbsmedia.co.kr%2Fcms%2Fuploads%2FCONTENTS_20261023101126_47c10115305b47e6da4614968963e40e_1.png&type=fff208_208_ar"
-    },
-    {
-      "rank": 6,
-      "title": "크래시2 : 분노의 도로",
-      "rating": 3.7,
-      "channel": "ENA",
-      "air_days": "월·화",
-      "synopsis": "칼 대신 운전대를 쥔 도로 위 빌런들을 소탕하는 교통범죄수사팀의 노브레이크 직진 수사극, 크래시의 두 번째 이야기",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261029_61%2F1793231428893bvUtC_PNG%2F8073eb6e4bc374ae765ca076f83cfe92.png"
-    },
-    {
-      "rank": 7,
-      "title": "나인 투 식스' 박민영, 육성재에 \"내 사람",
-      "rating": 3.2,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": ""
     }
   ],
   "variety": [
