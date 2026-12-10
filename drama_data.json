@@ -1,18 +1,8 @@
 {
-  "updated": "2026-12-09T00:03:44",
+  "updated": "2026-12-10T00:03:43",
   "dramas": [
     {
       "rank": 1,
-      "title": "김부장",
-      "rating": 23.1,
-      "channel": "SBS",
-      "air_days": "",
-      "synopsis": "'세상에서 가장 평범한' 아빠가 하나 뿐인 딸을 되찾기 위해 '세상에서 가장 위험한' 남자가 되어 싸우는 아빠 유니버스 복수 액션 드라마",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20260801_19%2FmMBy5_1785594398590Dtyzd_JPEG%2Fd8501257-d85d-4d55-9ecd-ff853a2eee1c.jpg"
-    },
-    {
-      "rank": 2,
       "title": "사랑이 온다",
       "rating": 17.8,
       "channel": "KBS2",
@@ -22,7 +12,7 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260707_59%2F1783387883554RzKRM_JPEG%2Fab4c99424b0dc0e7c60e8ccdb0ef7b46.jpg"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "굿파트너2",
       "rating": 14.6,
       "channel": "SBS",
@@ -30,6 +20,16 @@
       "synopsis": "이혼이 ‘체질’인 대표 변호사 차은경과 이혼에 ‘진심’인 경력직 변호사 강혜성이 서로의 굿파트너가 되어 펼치는 사이다 이혼쇼",
       "cast": [],
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
+    },
+    {
+      "rank": 3,
+      "title": "10년 기다렸는데 1회 보다 껐다",
+      "rating": 14.0,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fi.ytimg.com%2Fvi%2FF-Q9rTE9wAM%2Fmaxresdefault.jpg&type=f280_156"
     },
     {
       "rank": 4,
@@ -43,6 +43,16 @@
     },
     {
       "rank": 5,
+      "title": "욕망의 덫",
+      "rating": 8.1,
+      "channel": "KBS2",
+      "air_days": "",
+      "synopsis": "살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260723_172%2F1784771393221V75Tw_PNG%2F1db379c8b441213deb13cd00fe1202dd.png"
+    },
+    {
+      "rank": 6,
       "title": "기프트",
       "rating": 6.4,
       "channel": "tvN",
@@ -52,9 +62,9 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261112_229%2F1794446378611VotxA_PNG%2Ffd4865a39fc87e4500d7a5218bd59de3.png"
     },
     {
-      "rank": 6,
-      "title": "막장 드라마는 욕하면서도 본다며?",
-      "rating": 5.7,
+      "rank": 7,
+      "title": "두번째 시그널'은 전작인 '나의 유죄인간",
+      "rating": 6.0,
       "channel": "",
       "air_days": "",
       "synopsis": "",
@@ -62,19 +72,39 @@
       "poster_url": ""
     },
     {
-      "rank": 7,
-      "title": "문무",
-      "rating": 5.3,
-      "channel": "KBS2",
-      "air_days": "토·일",
-      "synopsis": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
+      "rank": 8,
+      "title": "가족관계증명서",
+      "rating": 6.0,
+      "channel": "MBC",
+      "air_days": "목",
+      "synopsis": "태어난 순간부터 가족을 무너뜨린 존재로 낙인찍힌 한 아이와, 냉혹한 편견과 운명에 맞서 자신의 삶을 되찾아 가는 여성의 이야기를 담은 드라마",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261013_74%2F1791850698364JRlq0_PNG%2F865bc51bafb26394518a558deda81bcc.png"
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260706_100%2F1783302305887fq7bL_JPEG%2Fa6e56f9d56d0c60d09a8c68e34975828.jpg"
+    },
+    {
+      "rank": 9,
+      "title": "두번째 시그널(시그널2)",
+      "rating": 5.9,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": ""
     }
   ],
   "variety": [
     {
       "rank": 1,
+      "title": "미운 우리 새끼",
+      "rating": 7.9,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2FiQUvU41UU81t3LtKnQnADlO1RAZp2D988BSdg_Kwzjc0YNiXilrycJ7HWZa_1I53SRz72bCipqMCE701xLOQVw.webp&type=fff208_208_ar"
+    },
+    {
+      "rank": 2,
       "title": "PD수첩",
       "rating": 6.5,
       "channel": "",
@@ -84,7 +114,7 @@
       "poster_url": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fyt3.ggpht.com%2FktaaNLsw4-3PdQYb9zvmvbupevIxklQxhfFdI75Ps20l7HJrZcJ2y_QHY1gXCehx1KKG1Clogg%3Ds800-c-k-c0x00ffffff-no-rj&type=f70_70"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "6시 내고향",
       "rating": 5.9,
       "channel": "",
