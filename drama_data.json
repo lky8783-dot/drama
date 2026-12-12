@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-11T00:03:10",
+  "updated": "2026-12-12T00:03:20",
   "dramas": [
     {
       "rank": 1,
+      "title": "김부장",
+      "rating": 23.1,
+      "channel": "SBS",
+      "air_days": "",
+      "synopsis": "'세상에서 가장 평범한' 아빠가 하나 뿐인 딸을 되찾기 위해 '세상에서 가장 위험한' 남자가 되어 싸우는 아빠 유니버스 복수 액션 드라마",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20260801_19%2FmMBy5_1785594398590Dtyzd_JPEG%2Fd8501257-d85d-4d55-9ecd-ff853a2eee1c.jpg"
+    },
+    {
+      "rank": 2,
+      "title": "사랑이 온다 시청률 17.8% 자체 최고",
+      "rating": 17.8,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=o&size=304x456&quality=100&direct=true&src=https%3A%2F%2Fs.pstatic.net%2Fmovie.phinf%2F20261130_262%2F1796020923477wJaXj_JPEG%2Fmovie_image.jpg%3Ftype%3Dw640_2"
+    },
+    {
+      "rank": 3,
       "title": "굿파트너2",
       "rating": 16.4,
       "channel": "SBS",
@@ -12,19 +32,29 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
     },
     {
-      "rank": 2,
-      "title": "기프트",
-      "rating": 6.4,
-      "channel": "tvN",
+      "rank": 4,
+      "title": "문무",
+      "rating": 5.3,
+      "channel": "KBS2",
       "air_days": "토·일",
-      "synopsis": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
+      "synopsis": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261112_229%2F1794446378611VotxA_PNG%2Ffd4865a39fc87e4500d7a5218bd59de3.png"
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261013_74%2F1791850698364JRlq0_PNG%2F865bc51bafb26394518a558deda81bcc.png"
     },
     {
-      "rank": 3,
+      "rank": 5,
+      "title": "두번째 시그널",
+      "rating": 4.8,
+      "channel": "tvN",
+      "air_days": "월·화",
+      "synopsis": "\"무전은 다시 시작될 거예요.\" 시그널, 그 두 번째 이야기",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261208_158%2F1796738764109oghru_JPEG%2F1cc9648d-07a8-44df-a43a-2db841bba684_naver.jpg"
+    },
+    {
+      "rank": 6,
       "title": "나인 투 식스",
-      "rating": 4.7,
+      "rating": 4.0,
       "channel": "SBS",
       "air_days": "수·목",
       "synopsis": "일로 자신을 증명하며 살아온 이성적인 여자가, 다정하고 감성적인 남자를 만나 일과 사랑, 행복의 기준을 다시 써 내려가는 온앤오프 워러밸 로맨스",
@@ -32,39 +62,29 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261103_134%2F1793667338998NvW39_JPEG%2F1fbc42e635ceff27b79aca9f1b4dbcb7.jpg"
     },
     {
-      "rank": 4,
-      "title": "욕망의 덫'(9.0%)과 '2TV 생생정보",
+      "rank": 7,
+      "title": "크래시2",
       "rating": 3.6,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
+      "channel": "ENA",
+      "air_days": "월·화",
+      "synopsis": "칼 대신 운전대를 쥔 도로 위 빌런들을 소탕하는 교통범죄수사팀의 노브레이크 직진 수사극, 크래시의 두 번째 이야기",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=http%3A%2F%2Fwww.celuvmedia.com%2Fupimages%2Fgisaimg%2F202611%2F06530486.jpg&type=fff208_208_ar"
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261029_61%2F1793231428893bvUtC_PNG%2F8073eb6e4bc374ae765ca076f83cfe92.png"
     },
     {
-      "rank": 5,
-      "title": "연애박사",
-      "rating": 2.7,
-      "channel": "ENA",
-      "air_days": "",
-      "synopsis": "고등학교 때 수영선수였지만 병으로 한 쪽 다리를 잃은 박사과정생 민재와, 진로를 잃고 방황하다 새로운 길에 들어선 석사과정생 유진. 로봇 연구실에서 피어난 두 청춘의 맵고, 쓰고, 달콤한 로맨스",
+      "rank": 8,
+      "title": "기프트",
+      "rating": 2.6,
+      "channel": "tvN",
+      "air_days": "토·일",
+      "synopsis": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260917_260%2F1789603250463ctrQ5_PNG%2Fc9c9a3e2df284a635df7f48c9d83ca50.png"
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261112_229%2F1794446378611VotxA_PNG%2Ffd4865a39fc87e4500d7a5218bd59de3.png"
     }
   ],
   "variety": [
     {
       "rank": 1,
-      "title": "미운 우리 새끼",
-      "rating": 7.9,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2FiQUvU41UU81t3LtKnQnADlO1RAZp2D988BSdg_Kwzjc0YNiXilrycJ7HWZa_1I53SRz72bCipqMCE701xLOQVw.webp&type=fff208_208_ar"
-    },
-    {
-      "rank": 2,
       "title": "PD수첩",
       "rating": 6.5,
       "channel": "",
@@ -74,29 +94,9 @@
       "poster_url": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fyt3.ggpht.com%2FktaaNLsw4-3PdQYb9zvmvbupevIxklQxhfFdI75Ps20l7HJrZcJ2y_QHY1gXCehx1KKG1Clogg%3Ds800-c-k-c0x00ffffff-no-rj&type=f70_70"
     },
     {
-      "rank": 3,
-      "title": "6시 내고향",
-      "rating": 5.9,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2FRQEgKXs_y7r2l4DALFoiH53vGhTMWhDRwtzjufsJUsHCfYlvvJsxEGsQiq8R-4zwL2qV84K1KVe4t7qu-mZQtQ.webp&type=fff208_208_ar"
-    },
-    {
-      "rank": 4,
-      "title": "크래시2",
-      "rating": 4.4,
-      "channel": "ENA",
-      "air_days": "월·화",
-      "synopsis": "칼 대신 운전대를 쥔 도로 위 빌런들을 소탕하는 교통범죄수사팀의 노브레이크 직진 수사극, 크래시의 두 번째 이야기",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261029_61%2F1793231428893bvUtC_PNG%2F8073eb6e4bc374ae765ca076f83cfe92.png"
-    },
-    {
-      "rank": 5,
-      "title": "아는 형님",
-      "rating": 1.0,
+      "rank": 2,
+      "title": "말자쇼",
+      "rating": 3.8,
       "channel": "",
       "air_days": "",
       "synopsis": "",
