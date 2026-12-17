@@ -1,20 +1,10 @@
 {
-  "updated": "2026-12-16T00:03:02",
+  "updated": "2026-12-17T00:03:35",
   "dramas": [
     {
       "rank": 1,
-      "title": "사랑이 온다",
-      "rating": 18.1,
-      "channel": "KBS2",
-      "air_days": "토·일",
-      "synopsis": "깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260707_59%2F1783387883554RzKRM_JPEG%2Fab4c99424b0dc0e7c60e8ccdb0ef7b46.jpg"
-    },
-    {
-      "rank": 2,
       "title": "굿파트너2",
-      "rating": 16.0,
+      "rating": 18.4,
       "channel": "SBS",
       "air_days": "금·토",
       "synopsis": "이혼이 ‘체질’인 대표 변호사 차은경과 이혼에 ‘진심’인 경력직 변호사 강혜성이 서로의 굿파트너가 되어 펼치는 사이다 이혼쇼",
@@ -22,19 +12,29 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
     },
     {
-      "rank": 3,
-      "title": "자격 없는 부모들 실격",
-      "rating": 16.0,
-      "channel": "",
+      "rank": 2,
+      "title": "21세기 대군부인",
+      "rating": 13.8,
+      "channel": "MBC",
       "air_days": "",
-      "synopsis": "",
+      "synopsis": "21세기 입헌군주제 대한민국을 배경으로 모든 걸 가진 재벌이지만 신분은 고작 평민이라 짜증스러운 여자와 왕의 아들이지만 아무것도 가질 수 없어 슬픈 남자의 운명 개척 신분 타파 로맨스를 그린 드라마",
       "cast": [],
-      "poster_url": ""
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260408_31%2F1775646441468uOXf2_JPEG%2F69879e283c06e96b5909494d0cec8e7e.jpg"
+    },
+    {
+      "rank": 3,
+      "title": "엄마가 미쳤어요",
+      "rating": 11.0,
+      "channel": "KBS1",
+      "air_days": "",
+      "synopsis": "평생 가족만을 위해 살아온 엄마와 자신만을 위해 살아온 엄마, 그리고 두 엄마의 자식들이 얽히며 벌어지는 파란만장한 가족 성장기를 그린 드라마",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
     },
     {
       "rank": 4,
-      "title": "아빠 실격",
-      "rating": 15.0,
+      "title": "아침마당",
+      "rating": 6.7,
       "channel": "",
       "air_days": "",
       "synopsis": "",
@@ -53,33 +53,13 @@
     },
     {
       "rank": 6,
-      "title": "나인 투 식스",
-      "rating": 5.1,
-      "channel": "SBS",
-      "air_days": "수·목",
-      "synopsis": "일로 자신을 증명하며 살아온 이성적인 여자가, 다정하고 감성적인 남자를 만나 일과 사랑, 행복의 기준을 다시 써 내려가는 온앤오프 워러밸 로맨스",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261103_134%2F1793667338998NvW39_JPEG%2F1fbc42e635ceff27b79aca9f1b4dbcb7.jpg"
-    },
-    {
-      "rank": 7,
-      "title": "뜨거운 안녕",
-      "rating": 1.3,
-      "channel": "tvN",
-      "air_days": "수·목",
-      "synopsis": "꿈을 향해 질주하던 ‘무명 개그맨 삼인방’이 ‘정체불명 수상녀’를 만나 저마다의 내일을 찾아가는 뜨겁고도 아름다운 실패 청산 성장기",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261210_164%2F1796871004462tohXr_JPEG%2F7e17842b-6e67-4902-bd96-1dded9efbef0_naver.jpg"
-    },
-    {
-      "rank": 8,
-      "title": "드라마 스페셜 2026 - 사운드:트랙",
-      "rating": 1.2,
+      "title": "같이 보는 별이 제일 예뻐",
+      "rating": 4.2,
       "channel": "",
       "air_days": "",
       "synopsis": "",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fsearch.pstatic.net%2Fcommon%3Ftype%3Df%26size%3D176x244%26quality%3D100%26direct%3Dtrue%26src%3Dhttps%253A%252F%252Fcsearch-phinf.pstatic.net%252F20261103_84%252F1793682938885rKDT1_JPEG%252F57_42230373_poster_image_1793682938867.jpg&type=fff208_208_ar"
+      "poster_url": ""
     }
   ],
   "variety": [
