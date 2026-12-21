@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:02:57",
+  "updated": "2026-12-21T00:03:14",
   "dramas": [
     {
       "rank": 1,
@@ -13,16 +13,6 @@
     },
     {
       "rank": 2,
-      "title": "사기결혼",
-      "rating": 17.9,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": ""
-    },
-    {
-      "rank": 3,
       "title": "굿파트너2",
       "rating": 17.9,
       "channel": "SBS",
@@ -32,37 +22,27 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
     },
     {
-      "rank": 4,
-      "title": "엄마가 미쳤어요",
-      "rating": 11.9,
-      "channel": "KBS1",
-      "air_days": "",
-      "synopsis": "평생 가족만을 위해 살아온 엄마와 자신만을 위해 살아온 엄마, 그리고 두 엄마의 자식들이 얽히며 벌어지는 파란만장한 가족 성장기를 그린 드라마",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
-    },
-    {
-      "rank": 5,
-      "title": "엄마가 미쳤어요'는 10.5%, 3위",
-      "rating": 7.1,
+      "rank": 3,
+      "title": "사기결혼",
+      "rating": 17.9,
       "channel": "",
       "air_days": "",
       "synopsis": "",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fimages.khan.co.kr%2Farticle%2F2026%2F10%2F29%2Fnews-p.v1.20261029.354fcf4f4a8541148b70954a551f520d_P1.jpg&type=fff208_208_ar"
+      "poster_url": ""
     },
     {
-      "rank": 6,
+      "rank": 4,
       "title": "두번째 시그널",
       "rating": 5.9,
       "channel": "tvN",
       "air_days": "월·화",
       "synopsis": "\"무전은 다시 시작될 거예요.\" 시그널, 그 두 번째 이야기",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261215_200%2F1797344284256ftxK4_JPEG%2F85c822ba-2fcd-49c6-9df9-21beb6b6621b_naver.jpg"
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261221_253%2F1797809524438kfP7R_JPEG%2Fb37fd5ef-31b1-41f9-8b35-49755d9eff38_naver.jpg"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "문무",
       "rating": 5.1,
       "channel": "KBS2",
@@ -72,9 +52,9 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261013_74%2F1791850698364JRlq0_PNG%2F865bc51bafb26394518a558deda81bcc.png"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "나인 투 식스",
-      "rating": 5.1,
+      "rating": 4.2,
       "channel": "SBS",
       "air_days": "수·목",
       "synopsis": "일로 자신을 증명하며 살아온 이성적인 여자가, 다정하고 감성적인 남자를 만나 일과 사랑, 행복의 기준을 다시 써 내려가는 온앤오프 워러밸 로맨스",
@@ -85,16 +65,6 @@
   "variety": [
     {
       "rank": 1,
-      "title": "욕망의 덫",
-      "rating": 9.0,
-      "channel": "KBS2",
-      "air_days": "",
-      "synopsis": "살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260723_172%2F1784771393221V75Tw_PNG%2F1db379c8b441213deb13cd00fe1202dd.png"
-    },
-    {
-      "rank": 2,
       "title": "놀면 뭐하니?",
       "rating": 5.1,
       "channel": "",
