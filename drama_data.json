@@ -1,18 +1,8 @@
 {
-  "updated": "2026-12-21T00:03:14",
+  "updated": "2026-12-22T00:03:31",
   "dramas": [
     {
       "rank": 1,
-      "title": "사랑이 온다",
-      "rating": 18.1,
-      "channel": "KBS2",
-      "air_days": "토·일",
-      "synopsis": "깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260707_59%2F1783387883554RzKRM_JPEG%2Fab4c99424b0dc0e7c60e8ccdb0ef7b46.jpg"
-    },
-    {
-      "rank": 2,
       "title": "굿파트너2",
       "rating": 17.9,
       "channel": "SBS",
@@ -22,7 +12,7 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261030_122%2F1793322344324QHT7v_JPEG%2Fce9be30af848004eda844f065209440b.jpg"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "사기결혼",
       "rating": 17.9,
       "channel": "",
@@ -32,27 +22,47 @@
       "poster_url": ""
     },
     {
+      "rank": 3,
+      "title": "엄마가 미쳤어요",
+      "rating": 11.5,
+      "channel": "KBS1",
+      "air_days": "금",
+      "synopsis": "평생 가족만을 위해 살아온 엄마와 자신만을 위해 살아온 엄마, 그리고 두 엄마의 자식들이 얽히며 벌어지는 파란만장한 가족 성장기를 그린 드라마",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
+    },
+    {
       "rank": 4,
-      "title": "두번째 시그널",
-      "rating": 5.9,
+      "title": "기프트",
+      "rating": 7.4,
+      "channel": "tvN",
+      "air_days": "토·일",
+      "synopsis": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261112_229%2F1794446378611VotxA_PNG%2Ffd4865a39fc87e4500d7a5218bd59de3.png"
+    },
+    {
+      "rank": 5,
+      "title": "시그널",
+      "rating": 6.3,
       "channel": "tvN",
       "air_days": "월·화",
       "synopsis": "\"무전은 다시 시작될 거예요.\" 시그널, 그 두 번째 이야기",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261221_253%2F1797809524438kfP7R_JPEG%2Fb37fd5ef-31b1-41f9-8b35-49755d9eff38_naver.jpg"
-    },
-    {
-      "rank": 5,
-      "title": "문무",
-      "rating": 5.1,
-      "channel": "KBS2",
-      "air_days": "토·일",
-      "synopsis": "600년간 이어진 전쟁과 삼국 내부의 격변 속에서 승리를 위해 모든 것을 건 지도자들의 이야기를 그린 드라마",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261013_74%2F1791850698364JRlq0_PNG%2F865bc51bafb26394518a558deda81bcc.png"
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261221_244%2F1797862805144c5xGk_JPEG%2Fcf256faa-a551-423c-94d2-a2fc9b90aa17_naver.jpg"
     },
     {
       "rank": 6,
+      "title": "두번째 시그널",
+      "rating": 6.0,
+      "channel": "tvN",
+      "air_days": "월·화",
+      "synopsis": "\"무전은 다시 시작될 거예요.\" 시그널, 그 두 번째 이야기",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261221_244%2F1797862805144c5xGk_JPEG%2Fcf256faa-a551-423c-94d2-a2fc9b90aa17_naver.jpg"
+    },
+    {
+      "rank": 7,
       "title": "나인 투 식스",
       "rating": 4.2,
       "channel": "SBS",
@@ -65,6 +75,16 @@
   "variety": [
     {
       "rank": 1,
+      "title": "놀면 뭐하니",
+      "rating": 7.0,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MDJfMTgz%2FMDAxNzg1NjY5OTUyNTI5.0YrpQnXdtQHvizU3YQTnLr_6wN7Wk_J4Wyckam_5TjUg.uQhQH9_FAsF8vNHgRZqgkLz598BreDs2_4i2eQR2gHYg.JPEG%2F%25C8%25AD%25B8%25E9_%25C4%25B8%25C3%25B3_2026-08-02_202502.jpg%23309x388&type=ff256_336"
+    },
+    {
+      "rank": 2,
       "title": "놀면 뭐하니?",
       "rating": 5.1,
       "channel": "",
