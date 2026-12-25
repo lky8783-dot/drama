@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T00:02:54",
+  "updated": "2026-12-25T00:02:58",
   "dramas": [
     {
       "rank": 1,
       "title": "김부장",
-      "rating": 23.0,
+      "rating": 23.1,
       "channel": "SBS",
       "air_days": "",
       "synopsis": "'세상에서 가장 평범한' 아빠가 하나 뿐인 딸을 되찾기 위해 '세상에서 가장 위험한' 남자가 되어 싸우는 아빠 유니버스 복수 액션 드라마",
@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "title": "사랑이 온다",
-      "rating": 17.1,
+      "rating": 20.0,
       "channel": "KBS2",
       "air_days": "토·일",
       "synopsis": "깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마",
@@ -43,28 +43,28 @@
     },
     {
       "rank": 5,
-      "title": "나인 투 식스",
-      "rating": 4.6,
-      "channel": "SBS",
-      "air_days": "수·목",
-      "synopsis": "일로 자신을 증명하며 살아온 이성적인 여자가, 다정하고 감성적인 남자를 만나 일과 사랑, 행복의 기준을 다시 써 내려가는 온앤오프 워러밸 로맨스",
+      "title": "욕망의 덫",
+      "rating": 9.4,
+      "channel": "KBS2",
+      "air_days": "",
+      "synopsis": "살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261103_134%2F1793667338998NvW39_JPEG%2F1fbc42e635ceff27b79aca9f1b4dbcb7.jpg"
+      "poster_url": ""
+    },
+    {
+      "rank": 6,
+      "title": "신의 구슬",
+      "rating": 4.4,
+      "channel": "JTBC",
+      "air_days": "토",
+      "synopsis": "30년간 이어진 몽골과의 전쟁으로 패색이 짙어가던 서기 1258년(고려시대), 호국의 성물 관음보주를 찾아 전쟁터로 뛰어든 호송대의 영웅적 투쟁과 그들을 구하려는 황녀의 이야기를 담은 드라마",
+      "cast": [],
+      "poster_url": ""
     }
   ],
   "variety": [
     {
       "rank": 1,
-      "title": "미스터트롯4",
-      "rating": 10.6,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2F88PW79Gy20OvC5JJo0YeaNbI7-hRAR1NpJ9KictR-9Q8cl8pgCHCCK1imPpCPatOHM8pDi45WYEqYp1GUbsRRA.webp&type=fff208_208_ar"
-    },
-    {
-      "rank": 2,
       "title": "아침마당",
       "rating": 6.9,
       "channel": "",
@@ -74,27 +74,7 @@
       "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2F7G93BoaBpTTMW4nLlvDIdoCz44SBnA_SXjPAelAI9TvSLGH9JzYdO_g_Knb_Uv2_T19mC3IiU8MI9EXJc9J0bA.webp&type=fff208_208_ar"
     },
     {
-      "rank": 3,
-      "title": "기프트",
-      "rating": 6.5,
-      "channel": "tvN",
-      "air_days": "토·일",
-      "synopsis": "불의의 사고 이후 남다른 능력이 생긴 프로팀 야구 코치가 아마추어 꼴찌 팀인 덕천고 야구부 감독으로 부임하면서 벌어지는 뜨겁고 치열하고 눈물나는 한 시즌의 이야기",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20261112_229%2F1794446378611VotxA_PNG%2Ffd4865a39fc87e4500d7a5218bd59de3.png"
-    },
-    {
-      "rank": 4,
-      "title": "PD수첩",
-      "rating": 6.5,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Fyt3.ggpht.com%2FktaaNLsw4-3PdQYb9zvmvbupevIxklQxhfFdI75Ps20l7HJrZcJ2y_QHY1gXCehx1KKG1Clogg%3Ds800-c-k-c0x00ffffff-no-rj&type=f70_70"
-    },
-    {
-      "rank": 5,
+      "rank": 2,
       "title": "놀면 뭐하니?",
       "rating": 5.1,
       "channel": "",
@@ -102,16 +82,6 @@
       "synopsis": "",
       "cast": [],
       "poster_url": "https://search.pstatic.net/common/?src=http%3A%2F%2Fblogfiles.naver.net%2FMjAyNjA4MDJfMTgz%2FMDAxNzg1NjY5OTUyNTI5.0YrpQnXdtQHvizU3YQTnLr_6wN7Wk_J4Wyckam_5TjUg.uQhQH9_FAsF8vNHgRZqgkLz598BreDs2_4i2eQR2gHYg.JPEG%2F%25C8%25AD%25B8%25E9_%25C4%25B8%25C3%25B3_2026-08-02_202502.jpg%23309x388&type=ff256_336"
-    },
-    {
-      "rank": 6,
-      "title": "아는 형님",
-      "rating": 1.0,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": ""
     }
   ]
 }
