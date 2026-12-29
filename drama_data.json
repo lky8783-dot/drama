@@ -1,8 +1,28 @@
 {
-  "updated": "2026-12-28T00:04:02",
+  "updated": "2026-12-29T00:05:23",
   "dramas": [
     {
       "rank": 1,
+      "title": "사랑이 온다",
+      "rating": 15.7,
+      "channel": "KBS2",
+      "air_days": "토·일",
+      "synopsis": "깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마",
+      "cast": [],
+      "poster_url": ""
+    },
+    {
+      "rank": 2,
+      "title": "시그널",
+      "rating": 12.5,
+      "channel": "tvN",
+      "air_days": "월·화",
+      "synopsis": "\"무전은 다시 시작될 거예요.\" 시그널, 그 두 번째 이야기",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/common?type=n&size=640x360&quality=100&direct=true&src=https%3A%2F%2Fphinf.pstatic.net%2Ftvcast%2F20261228_65%2F1798467844770VmBPL_JPEG%2Fdc4fec9a-0820-40c1-9732-cfd5fc05bfc4_naver.jpg"
+    },
+    {
+      "rank": 3,
       "title": "엄마가 미쳤어요",
       "rating": 11.6,
       "channel": "KBS1",
@@ -12,41 +32,39 @@
       "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
     },
     {
-      "rank": 2,
-      "title": "미운 우리 새끼",
-      "rating": 10.1,
-      "channel": "",
+      "rank": 4,
+      "title": "욕망의 덫",
+      "rating": 9.4,
+      "channel": "KBS2",
       "air_days": "",
-      "synopsis": "",
+      "synopsis": "살인 누명으로 인생을 빼앗긴 여자가 거대한 욕망에 맞서는 운명 복원 리벤지 극",
       "cast": [],
       "poster_url": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "전국노래자랑",
       "rating": 8.2,
       "channel": "",
       "air_days": "",
       "synopsis": "",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Ffile-dit.kinolights.com%2F1200x630%2Foriginal%2Fcontent_still_cut%2F202307%2F12%2F4a689070-5de3-4230-b371-6fdcb2000b8c.jpg&type=fff208_208_ar"
+      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fimg.kbs.co.kr%2Fkbs%2F960x540%2Fhttps%3A%2F%2Fimg.kbs.co.kr%2Fpgm%2Fresource%2Fprogram%2FT2000%2FT2000-0054%2FPS-2018197697-01-000%2FPS-2018197697-01-000_00_04.png&type=fff208_208_ar"
     },
     {
-      "rank": 4,
-      "title": "아침마당'(6.9%), '유 퀴즈 온 더 블럭",
-      "rating": 4.0,
+      "rank": 6,
+      "title": "인간극장'의 '금연의 바당",
+      "rating": 7.6,
       "channel": "",
       "air_days": "",
       "synopsis": "",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fcdn.financialpost.co.kr%2Fnews%2Fphoto%2F202004%2F110731_76901_5613.jpg&type=fff208_208_ar"
-    }
-  ],
-  "variety": [
+      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fnewspd.co.kr%2Ffiles%2F_t%2Fsc44%2Fnewspd%2Ff%2Fgj%2F2026%2F12%2F28083024_1a225e4079bc9b32.jpg.v6b319f90_220a8.c1.jpg&type=fff208_208_ar"
+    },
     {
-      "rank": 1,
+      "rank": 7,
       "title": "아침마당",
-      "rating": 6.9,
+      "rating": 7.2,
       "channel": "",
       "air_days": "",
       "synopsis": "",
@@ -54,7 +72,19 @@
       "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2F7G93BoaBpTTMW4nLlvDIdoCz44SBnA_SXjPAelAI9TvSLGH9JzYdO_g_Knb_Uv2_T19mC3IiU8MI9EXJc9J0bA.webp&type=fff208_208_ar"
     },
     {
-      "rank": 2,
+      "rank": 8,
+      "title": "신의 구슬",
+      "rating": 4.4,
+      "channel": "JTBC",
+      "air_days": "토",
+      "synopsis": "30년간 이어진 몽골과의 전쟁으로 패색이 짙어가던 서기 1258년(고려시대), 호국의 성물 관음보주를 찾아 전쟁터로 뛰어든 호송대의 영웅적 투쟁과 그들을 구하려는 황녀의 이야기를 담은 드라마",
+      "cast": [],
+      "poster_url": ""
+    }
+  ],
+  "variety": [
+    {
+      "rank": 1,
       "title": "놀면 뭐하니?",
       "rating": 5.1,
       "channel": "",
@@ -62,6 +92,16 @@
       "synopsis": "",
       "cast": [],
       "poster_url": "https://search.pstatic.net/sunny/?src=https%3A%2F%2Ft1.daumcdn.net%2Fcafeattach%2F1YmK3%2Fee2fa1a191b0c421a19bc0097ddf3406f982d1df&type=ff504_336_aib"
+    },
+    {
+      "rank": 2,
+      "title": "지상파끼리만 비교해야 하나",
+      "rating": 5.0,
+      "channel": "",
+      "air_days": "",
+      "synopsis": "",
+      "cast": [],
+      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fcdn.sisaweek.com%2Fnews%2Fthumbnail%2F201912%2F128983_116999_2056_v150.jpg&type=fff208_208_ar"
     }
   ]
 }
