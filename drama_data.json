@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T00:03:54",
+  "updated": "2027-01-01T00:03:11",
   "dramas": [
     {
       "rank": 1,
@@ -20,26 +20,6 @@
       "synopsis": "깨진 가족의 파편을 모아 세상에서 가장 따뜻한 인생 한 상을 차려내는 두 남녀의 패밀리 레시피 드라마",
       "cast": [],
       "poster_url": ""
-    },
-    {
-      "rank": 3,
-      "title": "하야거탑",
-      "rating": 13.9,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": ""
-    },
-    {
-      "rank": 4,
-      "title": "엄마가 미쳤어요",
-      "rating": 11.6,
-      "channel": "KBS1",
-      "air_days": "금",
-      "synopsis": "평생 가족만을 위해 살아온 엄마와 자신만을 위해 살아온 엄마, 그리고 두 엄마의 자식들이 얽히며 벌어지는 파란만장한 가족 성장기를 그린 드라마",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/common?type=f&size=176x244&quality=100&direct=true&src=https%3A%2F%2Fcsearch-phinf.pstatic.net%2F20260923_236%2F1790140765448XK2Xb_PNG%2F642138b8fa54ea632931e260f95ba529.png"
     }
   ],
   "variety": [
@@ -61,7 +41,7 @@
       "air_days": "",
       "synopsis": "",
       "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fimg.kbs.co.kr%2Fkbs%2F960x540%2Fhttps%3A%2F%2Fimg.kbs.co.kr%2Fpgm%2Fresource%2Fprogram%2FT2000%2FT2000-0054%2FPS-2018197697-01-000%2FPS-2018197697-01-000_00_04.png&type=fff208_208_ar"
+      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2F9NvbIkS2a-3C-Bzl2oir-FLPyqK1VIbq6SM_5veIVT9trPXykT1--MKGC_bEqBrfcHb1VOqTDPTDpeKmadHaEA.webp&type=fff208_208_ar"
     },
     {
       "rank": 3,
