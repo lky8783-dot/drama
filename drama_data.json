@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T00:03:11",
+  "updated": "2027-01-02T00:03:01",
   "dramas": [
     {
       "rank": 1,
       "title": "굿파트너2",
-      "rating": 17.5,
+      "rating": 19.3,
       "channel": "SBS",
       "air_days": "금·토",
       "synopsis": "이혼이 ‘체질’인 대표 변호사 차은경과 이혼에 ‘진심’인 경력직 변호사 강혜성이 서로의 굿파트너가 되어 펼치는 사이다 이혼쇼",
@@ -35,16 +35,6 @@
     },
     {
       "rank": 2,
-      "title": "전국노래자랑",
-      "rating": 8.2,
-      "channel": "",
-      "air_days": "",
-      "synopsis": "",
-      "cast": [],
-      "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2F9NvbIkS2a-3C-Bzl2oir-FLPyqK1VIbq6SM_5veIVT9trPXykT1--MKGC_bEqBrfcHb1VOqTDPTDpeKmadHaEA.webp&type=fff208_208_ar"
-    },
-    {
-      "rank": 3,
       "title": "아침마당",
       "rating": 7.2,
       "channel": "",
@@ -54,7 +44,7 @@
       "poster_url": "https://search.pstatic.net/sunny?src=https%3A%2F%2Fi.namu.wiki%2Fi%2F7G93BoaBpTTMW4nLlvDIdoCz44SBnA_SXjPAelAI9TvSLGH9JzYdO_g_Knb_Uv2_T19mC3IiU8MI9EXJc9J0bA.webp&type=fff208_208_ar"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "title": "놀면 뭐하니?",
       "rating": 5.1,
       "channel": "",
